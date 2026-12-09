@@ -1,0 +1,14 @@
+torch
+torch-geometric
+torch-scatter
+torch-sparse
+torch-cluster
+torch-spline-conv
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+tqdm
+pyyaml
+seaborn
